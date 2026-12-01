@@ -93,7 +93,7 @@ form.contact input, form.contact textarea {
 form.contact textarea { min-height: 140px; resize: vertical; }
 .hp { position: absolute; left: -9999px; height: 0; width: 0; opacity: 0; }
 .notice { padding: 12px 14px; border-radius: 8px; font-size: 0.95rem; }
-.notice.ok { background: #fdeee6; color: #7c2d12; }
+.notice.ok { background: #e6f0ea; color: #1e5a3a; }
 .notice.err { background: #fdecec; color: #8a1f1f; }
 .meta { color: var(--muted); font-size: 0.92rem; }
 .post-list { list-style: none; padding: 0; }

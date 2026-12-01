@@ -16,7 +16,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Invalid request.' }, { status: 400 });
   }
 
-  if (clean(body.website, 200)) return NextResponse.json({ ok: true, checklists: [] });
+  if (clean(body.nl_trap, 200)) return NextResponse.json({ ok: true, checklists: [] });
 
   const name = clean(body.name, 120);
   const email = clean(body.email, 200);

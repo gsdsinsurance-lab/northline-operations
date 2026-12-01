@@ -46,7 +46,7 @@ export default function ContactForm() {
         What would you like help with?
         <textarea name="message" required maxLength={4000} />
       </label>
-      <input className="hp" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input className="hp" name="nl_trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <button className="btn" type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? 'Sending...' : 'Send message'}
       </button>

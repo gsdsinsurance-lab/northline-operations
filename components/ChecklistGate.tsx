@@ -35,7 +35,9 @@ export default function ChecklistGate() {
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(json.error || 'Something went wrong. Please try again.');
-      setLists(json.checklists || []);
+      const got: Checklist[] = json.checklists || [];
+      if (got.length === 0) throw new Error('Something went wrong. Please try again, or email info@northlineoperations.com.');
+      setLists(got);
       setStatus('ok');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong.');
@@ -100,7 +102,7 @@ export default function ChecklistGate() {
         Company (optional)
         <input name="company" maxLength={160} autoComplete="organization" />
       </label>
-      <input className="hp" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input className="hp" name="nl_trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <button className="btn" type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? 'One moment...' : 'Show me the checklists'}
       </button>

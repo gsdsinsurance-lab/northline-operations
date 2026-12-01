@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   }
 
   // Honeypot: bots fill the hidden field. Pretend success.
-  if (clean(body.website, 200)) return NextResponse.json({ ok: true });
+  if (clean(body.nl_trap, 200)) return NextResponse.json({ ok: true });
 
   const name = clean(body.name, 120);
   const email = clean(body.email, 200);
