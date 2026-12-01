@@ -143,3 +143,20 @@ form.contact textarea { min-height: 140px; resize: vertical; }
 .estimator label { display: block; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
 .estimator input { font: inherit; padding: 11px 12px; border: 1px solid #c8d0d8; border-radius: 8px; width: 100%; max-width: 280px; }
 .est-result { margin: 16px 0 12px; font-size: 1.1rem; }
+
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.ticks { list-style: none; padding: 0; margin: 12px 0; }
+.ticks li { padding-left: 26px; position: relative; margin-bottom: 10px; }
+.ticks li::before { content: ''; position: absolute; left: 0; top: 4px; width: 14px; height: 14px; border: 2px solid var(--navy); border-radius: 3px; }
+.locked { margin: 8px 0 12px; }
+.locked span { display: block; height: 12px; background: #dde1e8; border-radius: 3px; margin-bottom: 10px; }
+.locked span:nth-child(2) { width: 80%; }
+.locked span:nth-child(3) { width: 60%; }
+.gate-form h3 { margin-bottom: 12px; }
+.gate-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+.cl ul { list-style: none; padding: 0; }
+.cl li { margin-bottom: 10px; }
+.cl label { display: flex; gap: 8px; align-items: baseline; }
+.cl input[type=checkbox] { transform: translateY(2px); }
+.crit { font-style: normal; font-size: 0.75rem; font-weight: 700; color: #7c2d12; background: #fdeee6; padding: 1px 8px; border-radius: 999px; margin-left: 6px; white-space: nowrap; }
+@media print { header.site, footer.site, .gate-actions, .cta-band { display: none; } }

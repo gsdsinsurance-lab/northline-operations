@@ -162,6 +162,17 @@ export default function ErpAssurance() {
         </div>
       </section>
 
+      <section className="block">
+        <div className="wrap">
+          <div className="callout">
+            <p style={{ margin: 0 }}>
+              <strong>Free:</strong> the UAT-readiness and release-planning checklists I use on Dynamics 365 projects.{' '}
+              <a href="/readiness-checklists">See a preview and get the checklists</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <Testimonials where="erp" />
 
       <CtaBand title="Is your ERP go-live ready?" />
