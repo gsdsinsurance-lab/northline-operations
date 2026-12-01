@@ -66,14 +66,27 @@ export default function About() {
             </li>
           </ul>
 
+          <h2>Why clients work with me</h2>
+          <ul>
+            <li>I have done the work, not just advised on it: I have owned platforms, integrations and releases day to day.</li>
+            <li>I speak both languages: operations and finance on one side, developers and vendors on the other.</li>
+            <li>I measure results (cost, uptime and on-time delivery) and report them plainly to leadership.</li>
+          </ul>
+
+          <h2>Industries</h2>
+          <p>
+            Pharmaceutical and health logistics, manufacturing and distribution, warehousing, retail and e-commerce, and
+            the public sector, including Crown corporations.
+          </p>
+
           <h2>Credentials and tools</h2>
           <ul>
             <li>Bachelor&rsquo;s degree, Computer Science &amp; Engineering</li>
             <li>ISTQB Certified Tester, Foundation Level</li>
             <li>Workato IDE Developer Bootcamp</li>
             <li>
-              Tools: NetSuite, Dynamics 365 F&amp;O, Workato, Azure Service Bus, RabbitMQ, Orderful EDI, SQL, Snowflake,
-              Azure DevOps, Selenium, Robot Framework
+              Tools: NetSuite, Dynamics 365 F&amp;O and AX, Workato, Azure Service Bus, RabbitMQ, Orderful EDI, SFTP, HubSpot,
+              SQL, Snowflake, Sigma, Azure DevOps, Agile (Scrum, Kanban), Selenium, Robot Framework
             </li>
           </ul>
 
