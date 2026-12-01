@@ -1,0 +1,33 @@
+import Link from 'next/link';
+import { nav, site } from '@/lib/site';
+
+export default function Footer() {
+  return (
+    <footer className="site">
+      <div className="wrap cols">
+        <div>
+          <strong>{site.name}</strong>
+          <br />
+          {site.location}
+          <br />
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+          <br />
+          <a href={site.phoneHref}>{site.phone}</a>
+        </div>
+        <div>
+          {nav.map((n) => (
+            <div key={n.href}>
+              <Link href={n.href}>{n.label}</Link>
+            </div>
+          ))}
+          <div>
+            <a href={site.linkedin} rel="noopener noreferrer" target="_blank">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <div>&copy; {new Date().getFullYear()} {site.name}</div>
+      </div>
+    </footer>
+  );
+}
