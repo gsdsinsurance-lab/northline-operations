@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
+import Testimonials from '@/components/Testimonials';
 
 export const metadata: Metadata = {
   title: 'Dynamics 365 Testing & Go-Live Assurance - Northline',
@@ -160,6 +161,8 @@ export default function ErpAssurance() {
           </dl>
         </div>
       </section>
+
+      <Testimonials where="erp" />
 
       <CtaBand title="Is your ERP go-live ready?" />
     </>

@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: 'en_CA',
     url: site.url,
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Northline Operations' }],
   },
   alternates: { canonical: '/' },
 };
@@ -26,6 +27,8 @@ const jsonLd = {
   '@type': 'ProfessionalService',
   name: site.name,
   url: site.url,
+  logo: `${site.url}/icon.svg`,
+  image: `${site.url}/og.png`,
   email: site.email,
   telephone: '+1-289-689-2028',
   founder: { '@type': 'Person', name: site.owner },

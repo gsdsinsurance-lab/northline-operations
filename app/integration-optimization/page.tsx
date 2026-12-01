@@ -1,6 +1,9 @@
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
 import UsageChart from '@/components/UsageChart';
+import ProcessDiagram from '@/components/ProcessDiagram';
+import InventoryMock from '@/components/InventoryMock';
+import Testimonials from '@/components/Testimonials';
 
 export const metadata: Metadata = {
   title: 'Workato Integration Audit & Cost Reduction - Northline',
@@ -36,6 +39,7 @@ export default function IntegrationOptimization() {
       <section className="block soft">
         <div className="wrap">
           <h2>What we do</h2>
+          <ProcessDiagram />
           <div className="cards">
             <div className="mini"><h3>Inventory</h3><p>Every integration, mapped to the business process it supports.</p></div>
             <div className="mini"><h3>Measure</h3><p>Usage, cost drivers and failure rates, flow by flow.</p></div>
@@ -59,6 +63,14 @@ export default function IntegrationOptimization() {
             </div>
           </div>
           <UsageChart />
+        </div>
+      </section>
+
+      <section className="block">
+        <div className="wrap">
+          <h2>What you get</h2>
+          <p>Every flow, what it costs, who owns it, and what to do with it.</p>
+          <InventoryMock />
         </div>
       </section>
 
@@ -126,6 +138,8 @@ export default function IntegrationOptimization() {
           </dl>
         </div>
       </section>
+
+      <Testimonials where="integration" />
 
       <CtaBand title="Want to know what your integrations really cost?" />
     </>

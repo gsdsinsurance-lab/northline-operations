@@ -1,0 +1,28 @@
+import { testimonials } from '@/content/testimonials';
+
+type Where = 'home' | 'integration' | 'erp';
+
+export default function Testimonials({ where }: { where: Where }) {
+  const items = testimonials.filter((t) => !t.page || t.page === where);
+  if (items.length === 0) return null;
+  return (
+    <section className="block soft">
+      <div className="wrap">
+        <h2>What clients and colleagues say</h2>
+        <div className="quotes">
+          {items.map((t) => (
+            <figure className="quote" key={t.name + t.quote.slice(0, 12)}>
+              <blockquote>{t.quote}</blockquote>
+              <figcaption>
+                <strong>{t.name}</strong>
+                <span>
+                  {t.title}, {t.company}
+                </span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

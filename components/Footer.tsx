@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Logo from '@/components/Logo';
 import { nav, site } from '@/lib/site';
 
 export default function Footer() {
@@ -6,8 +7,7 @@ export default function Footer() {
     <footer className="site">
       <div className="wrap cols">
         <div>
-          <strong>{site.name}</strong>
-          <br />
+          <div className="footer-brand"><Logo height={34} /><strong>{site.name}</strong></div>
           {site.location}
           <br />
           <a href={`mailto:${site.email}`}>{site.email}</a>

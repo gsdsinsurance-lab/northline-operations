@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
+import Testimonials from '@/components/Testimonials';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -85,6 +86,8 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <Testimonials where="home" />
 
       <section className="block">
         <div className="wrap">
