@@ -89,23 +89,24 @@ export default function Home() {
       <section className="block">
         <div className="wrap">
           <h2>How an engagement works</h2>
-          <ol>
-            <li>
-              <strong>A 30-minute call.</strong> We decide together whether I can help. If not, I will say so.
-            </li>
-            <li>
-              <strong>A fixed-scope first step.</strong> An Integration Health Snapshot or an ERP Readiness Review, with
-              a price and dates agreed up front.
-            </li>
-            <li>
-              <strong>A plain-language plan.</strong> Findings, costs, risks and a prioritized list of actions your
-              leadership can approve.
-            </li>
-            <li>
-              <strong>Optional ongoing support.</strong> A monthly governance or assurance retainer if you want me to
-              stay close.
-            </li>
-          </ol>
+          <div className="cards">
+            <div className="mini">
+              <h3>A 30-minute call</h3>
+              <p>We decide together whether I can help. If not, I will say so.</p>
+            </div>
+            <div className="mini">
+              <h3>A fixed-scope first step</h3>
+              <p>An Integration Health Snapshot or an ERP Readiness Review, with a price and dates agreed up front.</p>
+            </div>
+            <div className="mini">
+              <h3>A plain-language plan</h3>
+              <p>Findings, costs, risks and a prioritized list of actions your leadership can approve.</p>
+            </div>
+            <div className="mini">
+              <h3>Optional ongoing support</h3>
+              <p>A monthly governance or assurance retainer if you want me to stay close.</p>
+            </div>
+          </div>
           <h3 style={{ marginTop: 32 }}>Who this is for</h3>
           <p>
             Mid-sized companies in distribution, logistics, manufacturing, retail and the public sector that run an ERP

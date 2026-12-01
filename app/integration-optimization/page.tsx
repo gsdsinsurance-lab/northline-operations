@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
+import UsageChart from '@/components/UsageChart';
 
 export const metadata: Metadata = {
   title: 'Workato Integration Audit & Cost Reduction - Northline',
@@ -29,22 +30,35 @@ export default function IntegrationOptimization() {
             flows, nobody owns most of them, usage-based licensing keeps climbing, and every failure is a surprise.
             Before a renewal or an ERP change, leadership wants to know what is really running.
           </p>
+        </div>
+      </section>
 
+      <section className="block soft">
+        <div className="wrap">
           <h2>What we do</h2>
-          <ul>
-            <li>Inventory every integration and map it to the business process it supports</li>
-            <li>Measure usage, cost drivers and failure rates flow by flow</li>
-            <li>Retire redundant and dormant flows</li>
-            <li>Redesign the rest around shared patterns so they are cheaper and easier to support</li>
-            <li>Set standards and ownership so new integrations stay clean</li>
-          </ul>
+          <div className="cards">
+            <div className="mini"><h3>Inventory</h3><p>Every integration, mapped to the business process it supports.</p></div>
+            <div className="mini"><h3>Measure</h3><p>Usage, cost drivers and failure rates, flow by flow.</p></div>
+            <div className="mini"><h3>Retire</h3><p>Redundant and dormant flows that cost money and add risk.</p></div>
+            <div className="mini"><h3>Redesign</h3><p>The rest, around shared patterns that are cheaper and easier to support.</p></div>
+            <div className="mini"><h3>Govern</h3><p>Standards and ownership so new integrations stay clean.</p></div>
+          </div>
+        </div>
+      </section>
 
-          <h2>A real result</h2>
-          <p>
-            On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+ business-critical
-            integrations cut platform usage by 50%, from about 600 million tasks a year to under 300 million, while
-            uptime stayed above 99%.
-          </p>
+      <section className="block">
+        <div className="wrap split">
+          <div>
+            <h2>A real result</h2>
+            <div className="callout">
+              <p style={{ margin: 0 }}>
+                On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+
+                business-critical integrations cut platform usage by 50%, from about 600 million tasks a year to under
+                300 million, while uptime stayed above 99%.
+              </p>
+            </div>
+          </div>
+          <UsageChart />
         </div>
       </section>
 

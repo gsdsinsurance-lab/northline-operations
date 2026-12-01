@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
 import { site } from '@/lib/site';
@@ -10,14 +12,20 @@ export const metadata: Metadata = {
 };
 
 export default function About() {
+  // Drop a photo at public/garry-sharma.jpg and it appears here automatically.
+  const hasPhoto = fs.existsSync(path.join(process.cwd(), 'public', 'garry-sharma.jpg'));
   return (
     <>
       <section className="page-head">
-        <div className="wrap">
-          <h1>About {site.owner}</h1>
-          <p className="lead">
-            Business applications and integration consultant, based in {site.location}.
-          </p>
+        <div className="wrap about-head">
+          {hasPhoto && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img className="headshot" src="/garry-sharma.jpg" alt={`${site.owner}, ${site.name}`} width={180} height={180} />
+          )}
+          <div>
+            <h1>About {site.owner}</h1>
+            <p className="lead">Business applications and integration consultant, based in {site.location}.</p>
+          </div>
         </div>
       </section>
 
