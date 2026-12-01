@@ -190,3 +190,5 @@ form.contact textarea { min-height: 140px; resize: vertical; }
 .stripe a.go { font-weight: 700; color: #9a3412; white-space: nowrap; }
 .estimator { max-width: none; }
 .table-scroll table { margin-bottom: 12px; }
+.result-row { align-items: stretch; }
+.result-row .callout { display: flex; align-items: center; }

@@ -37,15 +37,17 @@ export default function IntegrationOptimization() {
       </section>
 
       <section className="block">
-        <div className="wrap split">
-          <div>
+        <div className="wrap">
+          <div className="prose">
             <h2>The problem</h2>
             <p>
               Integration platforms such as Workato grow one workflow at a time. A few years in, there are hundreds of
               flows, nobody owns most of them, usage-based licensing keeps climbing, and every failure is a surprise.
               Before a renewal or an ERP change, leadership wants to know what is really running.
             </p>
-            <h2>A real result</h2>
+          </div>
+          <h2 style={{ marginTop: 24 }}>A real result</h2>
+          <div className="split result-row">
             <div className="callout">
               <p style={{ margin: 0 }}>
                 On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+
@@ -53,8 +55,8 @@ export default function IntegrationOptimization() {
                 year to about 250 million, while uptime stayed above 99%.
               </p>
             </div>
+            <UsageChart />
           </div>
-          <UsageChart />
         </div>
       </section>
 
