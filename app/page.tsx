@@ -80,7 +80,7 @@ export default function Home() {
             </div>
           </div>
           <p style={{ marginTop: 24 }} className="meta">
-            The result (about 600 million tasks a year down to about 250 million) came from a US pharmaceutical
+            The result (about 600 million tasks a year down to about 250 million, and an estimated $200K or more a year in avoided licensing cost) came from a US pharmaceutical
             logistics platform I led in-house. I am also the independent test and readiness lead on a current
             Dynamics 365 rollout for a provincial Crown corporation.
           </p>

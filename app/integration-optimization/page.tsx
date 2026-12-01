@@ -59,7 +59,7 @@ export default function IntegrationOptimization() {
               <p style={{ margin: 0 }}>
                 On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+
                 business-critical integrations cut platform usage by more than half, from about 600 million tasks a year to
-                about 250 million, while uptime stayed above 99%.
+                about 250 million, while uptime stayed above 99%. It also helped avoid an estimated $200K or more a year in licensing cost.
               </p>
             </div>
           </div>
