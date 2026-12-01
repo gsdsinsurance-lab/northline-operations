@@ -47,7 +47,7 @@ export default function About() {
           <ul>
             <li>
               Audited and redesigned 250+ business-critical integrations on a pharmaceutical logistics platform, cutting
-              platform usage by 50% with uptime above 99%
+              platform usage by more than half with uptime above 99%
             </li>
             <li>
               Helped define the architecture, requirements and roadmap for a custom warehouse management system, with

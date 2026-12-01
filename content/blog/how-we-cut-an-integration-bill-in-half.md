@@ -1,7 +1,7 @@
 ---
 title: "How we cut an integration platform bill in half"
 date: 2026-12-01
-description: "What an audit of 250+ integrations found, and how redesigning around common patterns cut usage by 50% without hurting uptime."
+description: "What an audit of 250+ integrations found, and how redesigning around common patterns cut usage by more than half without hurting uptime."
 draft: true
 ---
 
@@ -15,7 +15,7 @@ We audited every integration, retired the redundant ones, redesigned the rest ar
 
 ## The result
 
-Usage fell to under 300 million tasks a year, a 50% reduction, and uptime stayed above 99%.
+Usage fell to about 250 million tasks a year, a reduction of more than half, and uptime stayed above 99%.
 
 ## What this means for your environment
 

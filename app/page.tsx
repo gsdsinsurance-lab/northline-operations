@@ -74,12 +74,12 @@ export default function Home() {
               <span>integrations owned and redesigned</span>
             </div>
             <div>
-              <strong>50%</strong>
+              <strong>Over 50%</strong>
               <span>integration platform usage cut, with uptime above 99%</span>
             </div>
           </div>
           <p style={{ marginTop: 24 }} className="meta">
-            The 50% result (about 600 million tasks a year to under 300 million) came from a US pharmaceutical
+            The result (about 600 million tasks a year down to about 250 million) came from a US pharmaceutical
             logistics platform I led in-house. I am also the independent test and readiness lead on a current
             Dynamics 365 rollout for a provincial Crown corporation.
           </p>

@@ -53,8 +53,8 @@ export default function IntegrationOptimization() {
             <div className="callout">
               <p style={{ margin: 0 }}>
                 On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+
-                business-critical integrations cut platform usage by 50%, from about 600 million tasks a year to under
-                300 million, while uptime stayed above 99%.
+                business-critical integrations cut platform usage by more than half, from about 600 million tasks a year to
+                about 250 million, while uptime stayed above 99%.
               </p>
             </div>
           </div>
