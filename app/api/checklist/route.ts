@@ -16,7 +16,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Invalid request.' }, { status: 400 });
   }
 
-  if (clean(body.nl_trap, 200)) return NextResponse.json({ ok: true, checklists: [] });
+  // If a browser autofilled the hidden trap field, still show the checklists but do not record a lead.
+  if (clean(body.nl_trap, 200)) return NextResponse.json({ ok: true, checklists });
 
   const name = clean(body.name, 120);
   const email = clean(body.email, 200);
