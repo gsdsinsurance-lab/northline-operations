@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { appendLead } from '@/lib/leads';
 
 export const runtime = 'nodejs';
 
@@ -26,10 +27,13 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Please fill in your name, a valid email and a message.' }, { status: 400 });
   }
 
+  const saved = await appendLead({ source: 'Contact form', name, email, company, message });
+
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL;
   const from = process.env.CONTACT_FROM_EMAIL;
   if (!apiKey || !to || !from) {
+    if (saved) return NextResponse.json({ ok: true });
     return NextResponse.json(
       { error: 'The form is not set up yet. Please email info@northlineoperations.com directly.' },
       { status: 503 },
