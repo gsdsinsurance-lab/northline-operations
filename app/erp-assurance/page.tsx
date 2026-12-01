@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
 import Testimonials from '@/components/Testimonials';
+import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Dynamics 365 Testing & Go-Live Assurance - Northline',
@@ -19,17 +20,39 @@ export default function ErpAssurance() {
             Independent test strategy, UAT and go or no-go advice, so your leadership knows whether the rollout is ready
             before it goes live.
           </p>
+          <div className="head-actions">
+            <a className="btn" href={site.bookingUrl}>Book a 30-minute call</a>
+            <a className="btn secondary" href="#pricing">See pricing</a>
+          </div>
         </div>
       </section>
 
+      <div className="stripe">
+        <div className="wrap">
+          <span>
+            <strong>Free:</strong> the UAT-readiness and release-planning checklists I use on Dynamics 365 projects.
+          </span>
+          <a className="go" href="/readiness-checklists">Preview and get the checklists &rarr;</a>
+        </div>
+      </div>
+
       <section className="block">
-        <div className="wrap prose">
-          <h2>The problem</h2>
-          <p>
-            ERP projects are usually judged by the team and the vendor who run them. When testing is thin or late,
-            problems surface after go-live, when they cost the most. Internal teams often lack specialist Dynamics 365
-            testing experience, and nobody independent is accountable for saying &ldquo;not yet.&rdquo;
-          </p>
+        <div className="wrap split">
+          <div>
+            <h2>The problem</h2>
+            <p>
+              ERP projects are usually judged by the team and the vendor who run them. When testing is thin or late,
+              problems surface after go-live, when they cost the most. Internal teams often lack specialist Dynamics 365
+              testing experience, and nobody independent is accountable for saying &ldquo;not yet.&rdquo;
+            </p>
+          </div>
+          <div>
+            <h2>Who this fits</h2>
+            <p>
+              Organizations preparing for a Dynamics 365 or other ERP go-live, or already mid-project and concerned about
+              test coverage, schedule or vendor reporting.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -46,58 +69,7 @@ export default function ErpAssurance() {
         </div>
       </section>
 
-      <section className="block">
-        <div className="wrap">
-          <h2>The full testing lifecycle</h2>
-          <p>I have led testing through every stage of a Dynamics 365 project, so I can step in at whichever stage you are at.</p>
-          <div className="cards">
-            <div className="mini"><h3>Build-phase testing</h3><p>Catch defects while configuration and development are still under way.</p></div>
-            <div className="mini"><h3>SIT 1, 2 and 3</h3><p>Each integration test cycle, with entry and exit criteria and end-to-end cases.</p></div>
-            <div className="mini"><h3>UAT</h3><p>Acceptance testing that reflects real operational scenarios.</p></div>
-            <div className="mini"><h3>Performance testing</h3><p>Owning the plans and checking the system holds up under realistic load.</p></div>
-            <div className="mini"><h3>Test automation</h3><p>Regression coverage that survives version upgrades.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section className="block soft">
-        <div className="wrap split">
-          <div>
-            <h2>Experience behind it</h2>
-            <div className="panel">
-              <ul>
-                <li>
-                  Led the complete end-to-end test effort for a full Dynamics 365 F&amp;O implementation, across every
-                  phase: build-phase testing, SIT cycles 1, 2 and 3, UAT, performance testing and test automation
-                </li>
-                <li>Built a fully automated regression suite that kept four Microsoft version upgrades a year on schedule</li>
-                <li>
-                  Built a QA practice from scratch for a Dynamics 365 rollout, including the RFP and selection of the
-                  automation vendor
-                </li>
-                <li>
-                  Currently the independent test strategy lead on a Dynamics 365 rollout for a provincial Crown
-                  corporation
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div>
-            <h2>A second opinion on your partner&rsquo;s testing</h2>
-            <div className="callout">
-              <p style={{ margin: 0 }}>
-                If an implementation partner is already testing, you can still get an independent view. On a recent
-                Dynamics 365 rollout for a provincial Crown corporation, I reviewed the functional and performance
-                testing carried out by the implementation partner and gave independent feedback to the client. That
-                review covers whether test coverage matches your business processes, whether the results support a
-                go-live decision, and where the risks are that the partner&rsquo;s reports do not show.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="block">
+      <section className="block" id="pricing">
         <div className="wrap">
           <h2>Ways to work together</h2>
           <div className="table-scroll">
@@ -136,14 +108,59 @@ export default function ErpAssurance() {
         </div>
       </section>
 
-      <section className="block">
-        <div className="wrap prose">
-          <h2>Who this fits</h2>
-          <p>
-            Organizations preparing for a Dynamics 365 or other ERP go-live, or already mid-project and concerned about
-            test coverage, schedule or vendor reporting.
-          </p>
+      <section className="block soft">
+        <div className="wrap">
+          <h2>The full testing lifecycle</h2>
+          <p>I have led testing through every stage of a Dynamics 365 project, so I can step in at whichever stage you are at.</p>
+          <div className="cards">
+            <div className="mini"><h3>Build-phase testing</h3><p>Catch defects while configuration and development are still under way.</p></div>
+            <div className="mini"><h3>SIT 1, 2 and 3</h3><p>Each integration test cycle, with entry and exit criteria and end-to-end cases.</p></div>
+            <div className="mini"><h3>UAT</h3><p>Acceptance testing that reflects real operational scenarios.</p></div>
+            <div className="mini"><h3>Performance testing</h3><p>Owning the plans and checking the system holds up under realistic load.</p></div>
+            <div className="mini"><h3>Test automation</h3><p>Regression coverage that survives version upgrades.</p></div>
+          </div>
+        </div>
+      </section>
 
+      <section className="block">
+        <div className="wrap split">
+          <div>
+            <h2>Experience behind it</h2>
+            <div className="panel">
+              <ul>
+                <li>
+                  Led the complete end-to-end test effort for a full Dynamics 365 F&amp;O implementation, across every
+                  phase: build-phase testing, SIT cycles 1, 2 and 3, UAT, performance testing and test automation
+                </li>
+                <li>Built a fully automated regression suite that kept four Microsoft version upgrades a year on schedule</li>
+                <li>
+                  Built a QA practice from scratch for a Dynamics 365 rollout, including the RFP and selection of the
+                  automation vendor
+                </li>
+                <li>
+                  Currently the independent test strategy lead on a Dynamics 365 rollout for a provincial Crown
+                  corporation
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <h2>A second opinion on your partner&rsquo;s testing</h2>
+            <div className="callout">
+              <p style={{ margin: 0 }}>
+                If an implementation partner is already testing, you can still get an independent view. On a recent
+                Dynamics 365 rollout for a provincial Crown corporation, I reviewed the functional and performance
+                testing carried out by the implementation partner and gave independent feedback to the client. That
+                review covers whether test coverage matches your business processes, whether the results support a
+                go-live decision, and where the risks are that the partner&rsquo;s reports do not show.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="block soft">
+        <div className="wrap">
           <h2>Common questions</h2>
           <dl className="faq">
             <dt>Will you replace our QA team?</dt>
@@ -159,17 +176,6 @@ export default function ErpAssurance() {
               slipped.
             </dd>
           </dl>
-        </div>
-      </section>
-
-      <section className="block">
-        <div className="wrap">
-          <div className="callout">
-            <p style={{ margin: 0 }}>
-              <strong>Free:</strong> the UAT-readiness and release-planning checklists I use on Dynamics 365 projects.{' '}
-              <a href="/readiness-checklists">See a preview and get the checklists</a>.
-            </p>
-          </div>
         </div>
       </section>
 

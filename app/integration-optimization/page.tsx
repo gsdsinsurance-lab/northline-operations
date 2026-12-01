@@ -5,6 +5,7 @@ import ProcessDiagram from '@/components/ProcessDiagram';
 import InventoryMock from '@/components/InventoryMock';
 import Testimonials from '@/components/Testimonials';
 import SavingsEstimator from '@/components/SavingsEstimator';
+import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Workato Integration Audit & Cost Reduction - Northline',
@@ -23,17 +24,37 @@ export default function IntegrationOptimization() {
             Find out which integrations you are paying for, which ones are failing, and how to cut the cost without
             cutting reliability.
           </p>
+          <p className="facts">
+            Real result: about 600M &rarr; 250M platform tasks a year, uptime above 99%, an estimated $200K or more a
+            year in avoided licensing cost.
+          </p>
+          <div className="head-actions">
+            <a className="btn" href={site.bookingUrl}>Book a 30-minute call</a>
+            <a className="btn secondary" href="#pricing">See pricing</a>
+            <a className="btn secondary" href="#estimate">Estimate your savings</a>
+          </div>
         </div>
       </section>
 
       <section className="block">
-        <div className="wrap prose">
-          <h2>The problem</h2>
-          <p>
-            Integration platforms such as Workato grow one workflow at a time. A few years in, there are hundreds of
-            flows, nobody owns most of them, usage-based licensing keeps climbing, and every failure is a surprise.
-            Before a renewal or an ERP change, leadership wants to know what is really running.
-          </p>
+        <div className="wrap split">
+          <div>
+            <h2>The problem</h2>
+            <p>
+              Integration platforms such as Workato grow one workflow at a time. A few years in, there are hundreds of
+              flows, nobody owns most of them, usage-based licensing keeps climbing, and every failure is a surprise.
+              Before a renewal or an ERP change, leadership wants to know what is really running.
+            </p>
+            <h2>A real result</h2>
+            <div className="callout">
+              <p style={{ margin: 0 }}>
+                On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+
+                business-critical integrations cut platform usage by more than half, from about 600 million tasks a
+                year to about 250 million, while uptime stayed above 99%.
+              </p>
+            </div>
+          </div>
+          <UsageChart />
         </div>
       </section>
 
@@ -52,22 +73,6 @@ export default function IntegrationOptimization() {
       </section>
 
       <section className="block">
-        <div className="wrap split">
-          <div>
-            <h2>A real result</h2>
-            <div className="callout">
-              <p style={{ margin: 0 }}>
-                On a US pharmaceutical logistics platform I led in-house, an audit and redesign of 250+
-                business-critical integrations cut platform usage by more than half, from about 600 million tasks a year to
-                about 250 million, while uptime stayed above 99%. It also helped avoid an estimated $200K or more a year in licensing cost.
-              </p>
-            </div>
-          </div>
-          <UsageChart />
-        </div>
-      </section>
-
-      <section className="block">
         <div className="wrap">
           <h2>What you get</h2>
           <p>Every flow, what it costs, who owns it, and what to do with it.</p>
@@ -75,15 +80,7 @@ export default function IntegrationOptimization() {
         </div>
       </section>
 
-      <section className="block soft">
-        <div className="wrap">
-          <h2>Estimate your savings</h2>
-          <p>A quick, rough range before we talk.</p>
-          <SavingsEstimator />
-        </div>
-      </section>
-
-      <section className="block">
+      <section className="block" id="pricing">
         <div className="wrap">
           <h2>Ways to work together</h2>
           <div className="table-scroll">
@@ -125,26 +122,32 @@ export default function IntegrationOptimization() {
         </div>
       </section>
 
-      <section className="block">
-        <div className="wrap prose">
-          <h2>Platforms and tools</h2>
-          <p>
-            Workato, Azure Service Bus, RabbitMQ, Orderful EDI, SFTP, and the ERPs and business systems they connect
-            to, including NetSuite and Dynamics 365.
-          </p>
-
-          <h2>Common questions</h2>
-          <dl className="faq">
-            <dt>Do I need to use Workato?</dt>
-            <dd>No. The method applies to other integration platforms, and I will tell you where my depth is thinner.</dd>
-            <dt>Will you build the new integrations?</dt>
-            <dd>
-              The audit produces the plan and standards. Your team or partner can build from them, and I can stay on as
-              reviewer.
-            </dd>
-            <dt>Will this disrupt operations?</dt>
-            <dd>No. The review is read-only until you approve changes.</dd>
-          </dl>
+      <section className="block soft" id="estimate">
+        <div className="wrap split">
+          <div>
+            <h2>Estimate your savings</h2>
+            <p>A quick, rough range before we talk.</p>
+            <SavingsEstimator />
+          </div>
+          <div>
+            <h2>Common questions</h2>
+            <dl className="faq">
+              <dt>Do I need to use Workato?</dt>
+              <dd>No. The method applies to other integration platforms, and I will tell you where my depth is thinner.</dd>
+              <dt>Will you build the new integrations?</dt>
+              <dd>
+                The audit produces the plan and standards. Your team or partner can build from them, and I can stay on
+                as reviewer.
+              </dd>
+              <dt>Will this disrupt operations?</dt>
+              <dd>No. The review is read-only until you approve changes.</dd>
+            </dl>
+            <h2>Platforms and tools</h2>
+            <p>
+              Workato, Azure Service Bus, RabbitMQ, Orderful EDI, SFTP, and the ERPs and business systems they connect
+              to, including NetSuite and Dynamics 365.
+            </p>
+          </div>
         </div>
       </section>
 
