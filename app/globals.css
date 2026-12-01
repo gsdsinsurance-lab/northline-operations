@@ -160,3 +160,17 @@ form.contact textarea { min-height: 140px; resize: vertical; }
 .cl input[type=checkbox] { transform: translateY(2px); }
 .crit { font-style: normal; font-size: 0.75rem; font-weight: 700; color: #7c2d12; background: #fdeee6; padding: 1px 8px; border-radius: 999px; margin-left: 6px; white-space: nowrap; }
 @media print { header.site, footer.site, .gate-actions, .cta-band { display: none; } }
+
+.hero-link { margin-top: 18px; }
+.hero-link a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.proofband { background: #fdeee6; border-bottom: 1px solid #f3d3c1; padding: 16px 0; color: var(--navy); }
+.proofband strong { color: #7c2d12; }
+.teaser { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 0 12px 12px 0; padding: 24px 28px; }
+.teaser h2 { margin: 0 0 6px; font-size: 1.4rem; }
+.teaser p { margin: 0; max-width: 560px; }
+.meet { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.meet h2 { margin-bottom: 8px; }
+.meet p { margin: 0; max-width: 620px; }
+.faq { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.faq summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+.faq p { margin: 10px 0 0; }

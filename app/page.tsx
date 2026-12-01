@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
@@ -11,14 +13,44 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
 };
 
+const faqs = [
+  {
+    q: 'What does it cost?',
+    a: 'An Integration Health Snapshot starts at $2,500 CAD and an ERP Readiness Review at $7,500 CAD, both fixed-scope with a price and dates agreed up front. Prices are plus applicable taxes. Ongoing support is quoted separately.',
+  },
+  {
+    q: 'Do you replace our implementation partner?',
+    a: 'No. I work alongside your partner and your project team as an independent voice for your leadership, and I report to you.',
+  },
+  {
+    q: 'Which integration platforms do you cover?',
+    a: 'My hands-on experience is with Workato. The review method, matching how often data moves to how often the business needs it, applies to other usage-based platforms, and I will tell you up front if one is outside my depth.',
+  },
+  {
+    q: 'Can we keep this confidential?',
+    a: 'Yes. I am happy to sign a mutual non-disclosure agreement before we discuss specifics.',
+  },
+];
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
 export default function Home() {
+  const hasPhoto = fs.existsSync(path.join(process.cwd(), 'public', 'garry-sharma.jpg'));
   return (
     <>
       <section className="hero">
         <div className="wrap">
           <h1>Cut integration costs. De-risk your ERP rollout.</h1>
           <p className="lead">
-            Northline Operations helps operations-heavy companies bring down the cost of fragile integrations and get
+            Northline Operations helps operations-heavy companies bring down the cost of unreliable integrations and get
             independent, senior assurance on Dynamics 365 and other ERP projects.
           </p>
           <div className="actions">
@@ -29,6 +61,16 @@ export default function Home() {
               See our services
             </Link>
           </div>
+          <p className="hero-link">
+            <Link href="/readiness-checklists">Free: Dynamics 365 readiness checklists &rarr;</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="proofband">
+        <div className="wrap">
+          <strong>600M &rarr; 250M tasks a year.</strong> Integration platform usage cut by more than half, with uptime
+          above 99% and an estimated $200K or more a year in avoided licensing cost.
         </div>
       </section>
 
@@ -80,9 +122,8 @@ export default function Home() {
             </div>
           </div>
           <p style={{ marginTop: 24 }} className="meta">
-            The result (about 600 million tasks a year down to about 250 million, and an estimated $200K or more a year in avoided licensing cost) came from a US pharmaceutical
-            logistics platform I led in-house. I am also the independent test and readiness lead on a current
-            Dynamics 365 rollout for a provincial Crown corporation.
+            Results come from a US pharmaceutical logistics platform I led in-house, and from a current independent
+            test and readiness role on a Dynamics 365 rollout for a provincial Crown corporation.
           </p>
         </div>
       </section>
@@ -119,16 +160,50 @@ export default function Home() {
       </section>
 
       <section className="block soft">
-        <div className="wrap prose">
-          <h2>About</h2>
-          <p>
-            I am {site.owner}. I have spent 15 years implementing, integrating and testing business systems, including
-            NetSuite, Dynamics 365 and Workato environments. I have run the delivery teams, owned the platform budget
-            and answered to executives, so I can tell your team and your leadership the same thing in plain terms.
-          </p>
-          <Link href="/about">Read my story</Link>
+        <div className="wrap">
+          <div className="teaser">
+            <div>
+              <h2>Free Dynamics 365 readiness checklists</h2>
+              <p>
+                Practical go or no-go questions for UAT, plus a plan for the Dynamics 365 releases that follow go-live.
+                See a preview, then get the full checklists.
+              </p>
+            </div>
+            <Link className="btn" href="/readiness-checklists">
+              Preview the checklists
+            </Link>
+          </div>
         </div>
       </section>
+
+      <section className="block">
+        <div className="wrap meet">
+          {hasPhoto && (
+            <img className="headshot" src="/garry-sharma.jpg" alt={`${site.owner}, ${site.name}`} width={140} height={140} />
+          )}
+          <div>
+            <h2>Meet {site.owner}</h2>
+            <p>
+              One senior person on your project, from the first call to the final report. No hand-offs to a junior team.{' '}
+              <Link href="/about">Read my background</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="block soft">
+        <div className="wrap prose">
+          <h2>Common questions</h2>
+          {faqs.map((f) => (
+            <details className="faq" key={f.q}>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
       <CtaBand />
     </>

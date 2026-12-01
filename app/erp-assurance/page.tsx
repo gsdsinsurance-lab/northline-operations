@@ -107,7 +107,7 @@ export default function ErpAssurance() {
                   <th>Option</th>
                   <th>What you get</th>
                   <th>Timeline</th>
-                  <th>Price (CAD)</th>
+                  <th>Price (CAD, plus applicable taxes)</th>
                 </tr>
               </thead>
               <tbody>

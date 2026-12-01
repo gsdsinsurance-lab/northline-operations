@@ -93,7 +93,7 @@ export default function IntegrationOptimization() {
                   <th>Option</th>
                   <th>What you get</th>
                   <th>Timeline</th>
-                  <th>Price (CAD)</th>
+                  <th>Price (CAD, plus applicable taxes)</th>
                 </tr>
               </thead>
               <tbody>

@@ -21,12 +21,22 @@ export default function Footer() {
             </div>
           ))}
           <div>
+            <Link href="/readiness-checklists">Free checklists</Link>
+          </div>
+          <div>
+            <Link href="/privacy">Privacy policy</Link>
+          </div>
+          <div>
             <a href={site.linkedin} rel="noopener noreferrer" target="_blank">
               LinkedIn
             </a>
           </div>
         </div>
-        <div>&copy; {new Date().getFullYear()} {site.name}</div>
+        <div>
+          &copy; {new Date().getFullYear()} {site.name}
+          <br />
+          Operated by {site.owner}. Prices in CAD, plus applicable taxes.
+        </div>
       </div>
     </footer>
   );
