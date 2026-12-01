@@ -138,3 +138,8 @@ form.contact textarea { min-height: 140px; resize: vertical; }
 .quote blockquote { margin: 0 0 14px; font-size: 1.05rem; }
 .quote figcaption strong { display: block; color: var(--navy); }
 .quote figcaption span { color: var(--muted); font-size: 0.9rem; }
+
+.estimator { border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 24px 28px; max-width: 560px; }
+.estimator label { display: block; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
+.estimator input { font: inherit; padding: 11px 12px; border: 1px solid #c8d0d8; border-radius: 8px; width: 100%; max-width: 280px; }
+.est-result { margin: 16px 0 12px; font-size: 1.1rem; }

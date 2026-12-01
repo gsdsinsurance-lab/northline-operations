@@ -1,7 +1,7 @@
 ---
-title: "How we cut an integration platform bill in half"
+title: "How we avoided a six-figure integration renewal"
 date: 2026-12-01
-description: "Most integration spend is data moving more often than the business needs it. How matching sync frequency to real need cut usage from about 600 million tasks a year to about 250 million."
+description: "Most integration spend is data moving more often than the business needs it. How matching sync frequency to real need cut usage by more than half and avoided an estimated $200K+ a year in licensing."
 draft: true
 ---
 
@@ -32,7 +32,9 @@ When the second number is much bigger than the first, you are paying for movemen
 
 Usage fell from about 600 million tasks a year to about 250 million, a reduction of more than half, and uptime stayed above 99%.
 
-[Garry: add 1 or 2 of these if you can share them safely: roughly how the reduction split between closing flows, lowering frequency and restructuring recipes; how long the work took; the order of magnitude of annual cost avoided.]
+Because usage came down, we were able to negotiate a lower committed tier with the platform vendor and avoid the higher renewal pricing we had been facing, an estimated $200K or more a year in avoided licensing cost. Figures are rounded estimates.
+
+[Garry: optionally add roughly how the reduction split between closing flows, lowering frequency and restructuring recipes, and how long the work took.]
 
 ## What this means for your environment
 

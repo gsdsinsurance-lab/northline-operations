@@ -4,6 +4,7 @@ import UsageChart from '@/components/UsageChart';
 import ProcessDiagram from '@/components/ProcessDiagram';
 import InventoryMock from '@/components/InventoryMock';
 import Testimonials from '@/components/Testimonials';
+import SavingsEstimator from '@/components/SavingsEstimator';
 
 export const metadata: Metadata = {
   title: 'Workato Integration Audit & Cost Reduction - Northline',
@@ -75,6 +76,14 @@ export default function IntegrationOptimization() {
       </section>
 
       <section className="block soft">
+        <div className="wrap">
+          <h2>Estimate your savings</h2>
+          <p>A quick, rough range before we talk.</p>
+          <SavingsEstimator />
+        </div>
+      </section>
+
+      <section className="block">
         <div className="wrap">
           <h2>Ways to work together</h2>
           <div className="table-scroll">
