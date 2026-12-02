@@ -97,6 +97,10 @@ export default function Home() {
               <Link href="/erp-assurance">Learn more</Link>
             </div>
           </div>
+          <p className="meta" style={{ marginTop: 16 }}>
+            Also: <Link href="/qa-practice">QA practice setup and automation vendor selection</Link> for teams building
+            testing from scratch.
+          </p>
         </div>
       </section>
 

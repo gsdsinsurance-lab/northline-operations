@@ -65,7 +65,7 @@ export default function ErpAssurance() {
             <div className="mini"><h3>Performance and automation</h3><p>Scoped, planned and managed, including the automation vendor.</p></div>
             <div className="mini"><h3>Defect and readiness tracking</h3><p>Across every test cycle, in one view for leadership.</p></div>
             <div className="mini"><h3>Go or no-go</h3><p>A clear recommendation to leadership at each milestone.</p></div>
-            <div className="mini"><h3>QA practice setup</h3><p>Strategy, standards, team structure and automation vendor selection, for teams with no QA function yet.</p></div>
+            <div className="mini"><h3>QA practice setup</h3><p>Strategy, standards, team structure and automation vendor selection, for teams with no QA function yet. <a href="/qa-practice">Learn more</a></p></div>
           </div>
         </div>
       </section>
