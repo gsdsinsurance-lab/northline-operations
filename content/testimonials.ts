@@ -13,7 +13,7 @@ export const testimonials: Testimonial[] = [
       'Garry brought clear, independent testing leadership to our Dynamics 365 project. His recommendations at each milestone helped our leadership make confident go or no-go decisions, and he worked well across our implementation partner, IT, and the business.',
     name: 'Keji Allo',
     title: 'IT Lead',
-    company: 'a provincial Crown corporation',
+    company: 'ANBL',
     page: ['home', 'erp'],
   },
 ];
