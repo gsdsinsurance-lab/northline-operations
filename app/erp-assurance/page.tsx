@@ -59,12 +59,13 @@ export default function ErpAssurance() {
       <section className="block soft">
         <div className="wrap">
           <h2>What we do</h2>
-          <div className="cards">
+          <div className="cards cols3">
             <div className="mini"><h3>Test strategy</h3><p>End-to-end test cases derived from your business processes.</p></div>
             <div className="mini"><h3>UAT</h3><p>Planned and coordinated with the business, internal IT and the implementation partner.</p></div>
             <div className="mini"><h3>Performance and automation</h3><p>Scoped, planned and managed, including the automation vendor.</p></div>
             <div className="mini"><h3>Defect and readiness tracking</h3><p>Across every test cycle, in one view for leadership.</p></div>
             <div className="mini"><h3>Go or no-go</h3><p>A clear recommendation to leadership at each milestone.</p></div>
+            <div className="mini"><h3>QA practice setup</h3><p>Strategy, standards, team structure and automation vendor selection, for teams with no QA function yet.</p></div>
           </div>
         </div>
       </section>
@@ -93,6 +94,15 @@ export default function ErpAssurance() {
                   <td>$7,500&ndash;12,000</td>
                 </tr>
                 <tr>
+                  <td>QA Practice Setup &amp; Automation Vendor Selection</td>
+                  <td>
+                    Phase 1: assessment, test strategy, standards, release gates, QA team structure and a vendor RFP
+                    package. Phase 2: hiring support, RFP scoring and vendor onboarding
+                  </td>
+                  <td>Phase 1: 3&ndash;4 weeks. Phase 2: usually 2&ndash;3 months</td>
+                  <td>Phase 1 from $8,000&ndash;12,000. Phase 2 in monthly packages, about $6,000&ndash;9,000 a month</td>
+                </tr>
+                <tr>
                   <td>Assurance Retainer</td>
                   <td>Ongoing test strategy, UAT, automation scope and milestone advice</td>
                   <td>Monthly</td>
@@ -104,7 +114,7 @@ export default function ErpAssurance() {
               </tbody>
             </table>
           </div>
-          <p className="meta">Final price depends on project size and how many milestones you want covered.</p>
+          <p className="meta">Final price depends on project size and how many milestones you want covered. For QA practice setup, Phase 2 timing depends on how quickly your team can approve hiring and vendor decisions.</p>
         </div>
       </section>
 

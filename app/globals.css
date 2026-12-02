@@ -192,3 +192,5 @@ form.contact textarea { min-height: 140px; resize: vertical; }
 .table-scroll table { margin-bottom: 12px; }
 .result-row { align-items: stretch; }
 .result-row .callout { display: flex; align-items: center; }
+.cards.cols3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 720px) { .cards.cols3 { grid-template-columns: 1fr; } }
