@@ -12,7 +12,7 @@ export default function UsageChart() {
         </text>
         <line x1="40" y1="210" x2="440" y2="210" stroke="#c8d0d8" />
         <rect x="90" y="50" width="120" height="160" rx="6" fill="#9aa7b4" />
-        <rect x="270" y="143" width="120" height="67" rx="6" fill="#ef7a40" />
+        <rect x="270" y="143" width="120" height="67" rx="6" fill="#c2410c" />
         <text x="150" y="42" fontSize="15" fontWeight="700" textAnchor="middle" fill="#1b2430">
           ~600
         </text>

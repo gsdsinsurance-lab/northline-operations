@@ -18,7 +18,7 @@ export default function ProcessDiagram() {
           return (
             <g key={t}>
               <rect x={x} y="10" width={w} height="100" rx="10" fill="#091a43" />
-              <circle cx={x + 24} cy="36" r="13" fill="#ef7a40" />
+              <circle cx={x + 24} cy="36" r="13" fill="#c2410c" />
               <text x={x + 24} y="41" textAnchor="middle" fontSize="14" fontWeight="700" fill="#091a43">{i + 1}</text>
               <text x={x + 14} y="72" fontSize="17" fontWeight="700" fill="#fff">{t}</text>
               <text x={x + 14} y="94" fontSize="12.5" fill="#cfd8ea">{s}</text>
@@ -29,7 +29,7 @@ export default function ProcessDiagram() {
           );
         })}
         <path d="M380 112 L380 134" stroke="#464752" strokeWidth="2" strokeLinecap="round" />
-        <rect x="10" y="134" width="740" height="44" rx="10" fill="#fdeee6" stroke="#ef7a40" />
+        <rect x="10" y="134" width="740" height="44" rx="10" fill="#fdeee6" stroke="#c2410c" />
         <text x="380" y="161" textAnchor="middle" fontSize="15" fontWeight="700" fill="#7c2d12">Output: a prioritized plan your leadership can approve</text>
       </svg>
     </figure>
