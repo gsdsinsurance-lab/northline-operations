@@ -3,10 +3,10 @@ import { testimonials } from '@/content/testimonials';
 type Where = 'home' | 'integration' | 'erp';
 
 export default function Testimonials({ where }: { where: Where }) {
-  const items = testimonials.filter((t) => !t.page || t.page === where);
+  const items = testimonials.filter((t) => !t.page || [t.page].flat().includes(where));
   if (items.length === 0) return null;
   return (
-    <section className="block soft">
+    <section className="block">
       <div className="wrap">
         <h2>What clients and colleagues say</h2>
         <div className="quotes">

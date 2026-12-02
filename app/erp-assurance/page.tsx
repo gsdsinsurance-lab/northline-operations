@@ -56,6 +56,8 @@ export default function ErpAssurance() {
         </div>
       </section>
 
+      <Testimonials where="erp" />
+
       <section className="block soft">
         <div className="wrap">
           <h2>What we do</h2>
@@ -189,7 +191,6 @@ export default function ErpAssurance() {
         </div>
       </section>
 
-      <Testimonials where="erp" />
 
       <CtaBand title="Is your ERP go-live ready?" />
     </>
