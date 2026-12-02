@@ -1,8 +1,9 @@
 export default function Logo({ height = 38 }: { height?: number }) {
   return (
-    <svg height={height} viewBox="0 0 100 90" role="img" aria-label="Northline Operations mark" style={{ display: 'block', width: 'auto' }}>
-      <path d="M24 82 L24 22 L76 82 L76 30" fill="none" stroke="#091a43" strokeWidth="11" strokeLinejoin="miter" strokeMiterlimit="4" />
-      <polygon points="76,6 91,34 61,34" fill="#ef7a40" />
+    <svg height={height} viewBox="0 0 629 444" role="img" aria-label="Northline Operations mark" style={{ display: 'block', width: 'auto' }}>
+      <polygon points="123,7 235,7 407,224 375,344 203,154 135,400 0,444" fill="#091a43" />
+      <polygon points="217,222 350,382 267,382 201,292" fill="#ef7a40" />
+      <polygon points="420,62 629,0 515,407 393,407 488,64" fill="#d9480f" />
     </svg>
   );
 }
