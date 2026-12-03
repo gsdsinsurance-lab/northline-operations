@@ -206,3 +206,4 @@ form.contact textarea { min-height: 140px; resize: vertical; }
 .hero-chips { margin: 16px 0 0; }
 .hero-chips span { font-weight: 600; }
 .page-head .lead { max-width: 820px; margin-bottom: 10px; }
+.quotes { align-items: start; }

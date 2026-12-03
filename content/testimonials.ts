@@ -16,4 +16,12 @@ export const testimonials: Testimonial[] = [
     company: 'ANBL',
     page: ['home', 'erp'],
   },
+  {
+    quote:
+      'Garry brings vast experience from multiple ERP implementations, and it showed throughout our Dynamics 365 project. What stood out most was the accuracy of his foresight. The risks and challenges he flagged early on consistently played out just as he predicted. He was instrumental in helping us define and guide a proper end-to-end business process testing framework, while also providing valuable direction and recommendations on our test automation strategy. Beyond that, his deep risk assessments and detailed analysis of performance testing results and severities gave our leadership the clarity needed to make confident decisions. Collaborating seamlessly across our implementation partner, IT, and the business, Garry would be a tremendous asset to any organization.',
+    name: 'Shiran Daniel',
+    title: 'Quality Assurance Lead',
+    company: 'ANBL',
+    page: ['home', 'erp'],
+  },
 ];
