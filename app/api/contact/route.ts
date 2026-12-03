@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { appendLead } from '@/lib/leads';
 
 export const runtime = 'nodejs';
+export const maxDuration = 30;
 
 const clean = (v: unknown, max: number) => String(v ?? '').trim().slice(0, max);
 const esc = (s: string) =>
