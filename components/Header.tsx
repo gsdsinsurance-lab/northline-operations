@@ -13,6 +13,19 @@ export default function Header() {
             <i>OPERATIONS</i>
           </span>
         </Link>
+        <details className="mobile-menu">
+          <summary>Menu</summary>
+          <div className="mobile-links">
+            {nav.map((n) => (
+              <Link key={n.href} href={n.href}>
+                {n.label}
+              </Link>
+            ))}
+            <a className="btn" href={site.bookingUrl}>
+              Book a call
+            </a>
+          </div>
+        </details>
         <nav className="main" aria-label="Main">
           {nav.map((n) => (
             <Link key={n.href} href={n.href}>
