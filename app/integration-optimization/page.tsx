@@ -39,7 +39,7 @@ export default function IntegrationOptimization() {
             year in avoided licensing cost.
           </p>
           <div className="head-actions">
-            <a className="btn" href={site.bookingUrl}>Book a 30-minute call</a>
+            <a className="btn" href={site.bookingUrl}>Request a 30-minute call</a>
             <a className="btn secondary" href="#pricing">See pricing</a>
             <a className="btn secondary" href="#estimate">Estimate your savings</a>
           </div>

@@ -46,6 +46,10 @@ export default function ContactForm() {
         What would you like help with?
         <textarea name="message" required maxLength={4000} />
       </label>
+      <label>
+        Preferred times for a call (optional)
+        <input name="times" maxLength={200} placeholder="For example: weekdays after 4 pm Eastern" />
+      </label>
       <input className="hp" name="nl_trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <button className="btn" type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? 'Sending...' : 'Send message'}

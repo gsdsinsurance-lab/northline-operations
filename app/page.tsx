@@ -55,7 +55,7 @@ export default function Home() {
           </p>
           <div className="actions">
             <a className="btn" href={site.bookingUrl}>
-              Book a 30-minute call
+              Request a 30-minute call
             </a>
             <a className="btn secondary" href="#services">
               See our services

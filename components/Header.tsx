@@ -22,7 +22,7 @@ export default function Header() {
               </Link>
             ))}
             <a className="btn" href={site.bookingUrl}>
-              Book a call
+              Request a call
             </a>
           </div>
         </details>
@@ -33,7 +33,7 @@ export default function Header() {
             </Link>
           ))}
           <a className="btn" href={site.bookingUrl}>
-            Book a call
+            Request a call
           </a>
         </nav>
       </div>

@@ -4,7 +4,7 @@ import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Contact Northline Operations',
-  description: 'Book a 30-minute call about integration costs or ERP assurance. Hamilton, Ontario.',
+  description: 'Request a 30-minute call about integration costs or ERP assurance. Hamilton, Ontario.',
   alternates: { canonical: '/contact' },
 };
 
@@ -28,9 +28,8 @@ export default function Contact() {
           <div>
             <h2>Or reach me directly</h2>
             <p>
-              <a className="btn" href={site.bookingUrl}>
-                Book a 30-minute call
-              </a>
+              To request a 30-minute call, send a message with a few times that suit you. I will reply
+              within one business day to confirm one.
             </p>
             <p>
               Email: <a href={`mailto:${site.email}`}>{site.email}</a>

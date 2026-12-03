@@ -13,7 +13,7 @@ export default function CtaBand({
         <h2>{title}</h2>
         <p>{text}</p>
         <a className="btn" href={site.bookingUrl}>
-          Book a 30-minute call
+          Request a 30-minute call
         </a>
       </div>
     </section>

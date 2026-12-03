@@ -81,7 +81,7 @@ export default function ChecklistGate() {
         ))}
         <p className="meta">
           This is a generic sample. A tailored review scores your real state and adds written comments and a go or no-go
-          recommendation. <a href="/contact">Book a call</a>.
+          recommendation. <a href="/contact">Request a call</a>.
         </p>
       </div>
     );

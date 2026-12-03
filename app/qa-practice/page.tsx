@@ -21,7 +21,7 @@ export default function QaPractice() {
             it, and help you choose the automation vendor, so releases stop depending on luck.
           </p>
           <div className="head-actions">
-            <a className="btn" href={site.bookingUrl}>Book a 30-minute call</a>
+            <a className="btn" href={site.bookingUrl}>Request a 30-minute call</a>
             <a className="btn secondary" href="#pricing">See pricing</a>
           </div>
         </div>

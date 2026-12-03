@@ -22,7 +22,9 @@ export async function POST(req: Request) {
   const name = clean(body.name, 120);
   const email = clean(body.email, 200);
   const company = clean(body.company, 160);
-  const message = clean(body.message, 4000);
+  const times = clean(body.times, 200);
+  const rawMessage = clean(body.message, 4000);
+  const message = rawMessage + (rawMessage && times ? `\n\nPreferred times for a call: ${times}` : '');
 
   if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return NextResponse.json({ error: 'Please fill in your name, a valid email and a message.' }, { status: 400 });
