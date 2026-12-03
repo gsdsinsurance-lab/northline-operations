@@ -38,6 +38,19 @@ const nextConfig = {
         destination: '/blog',
         permanent: true,
       },
+      // Other common leftovers from the old WordPress site -> home page
+      { source: '/pricing', destination: '/', permanent: true },
+      { source: '/pricing/', destination: '/', permanent: true },
+      { source: '/services', destination: '/', permanent: true },
+      { source: '/services/:path*', destination: '/', permanent: true },
+      { source: '/home', destination: '/', permanent: true },
+      { source: '/index.php', destination: '/', permanent: true },
+      { source: '/about-us', destination: '/about', permanent: true },
+      { source: '/about-us/', destination: '/about', permanent: true },
+      { source: '/feed', destination: '/', permanent: true },
+      { source: '/category/:path*', destination: '/', permanent: true },
+      { source: '/tag/:path*', destination: '/', permanent: true },
+      { source: '/author/:path*', destination: '/', permanent: true },
     ];
   },
 };
