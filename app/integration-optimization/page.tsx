@@ -19,11 +19,21 @@ export default function IntegrationOptimization() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <h1>Integration Assessment &amp; Optimization</h1>
+          <p className="eyebrow">Integration Assessment &amp; Optimization</p>
+          <h1>Cut Integration Costs Without Cutting Reliability.</h1>
           <p className="lead">
-            Find out which integrations you are paying for, which ones are failing, and how to cut the cost without
-            cutting reliability.
+            Independent integration reviews for organizations whose platform bills keep climbing and whose flows keep
+            failing.
           </p>
+          <p>
+            I inventory what is running, measure what it costs, retire what you do not need, and redesign the rest, giving
+            leadership a prioritized plan they can approve.
+          </p>
+          <div className="chips hero-chips">
+            <span>Integration audit</span>
+            <span>Workato and iPaaS</span>
+            <span>Licensing cost reduction</span>
+          </div>
           <p className="facts">
             Real result: about 600M &rarr; 250M platform tasks a year, uptime above 99%, an estimated $200K or more a
             year in avoided licensing cost.

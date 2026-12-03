@@ -15,13 +15,22 @@ export default function ErpAssurance() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <h1>Dynamics 365 &amp; ERP Implementation Assurance</h1>
+          <p className="eyebrow">Dynamics 365 &amp; ERP Implementation Assurance</p>
+          <h1>Know Your ERP Is Ready Before You Go Live.</h1>
           <p className="lead">
-            Independent test strategy, UAT and go or no-go advice, so your leadership knows whether the rollout is ready
-            before it goes live.
+            Independent Dynamics 365 and ERP assurance for organizations that cannot afford a failed implementation.
           </p>
+          <p>
+            I independently assess testing, UAT, integrations, performance and operational readiness, giving leadership
+            a clear, evidence-based go/no-go recommendation.
+          </p>
+          <div className="chips hero-chips">
+            <span>Independent assurance</span>
+            <span>D365 F&amp;O</span>
+            <span>ERP go-live readiness</span>
+          </div>
           <div className="head-actions">
-            <a className="btn" href={site.bookingUrl}>Book a 30-minute call</a>
+            <a className="btn" href={site.bookingUrl}>Book a 30-minute readiness call</a>
             <a className="btn secondary" href="#pricing">See pricing</a>
           </div>
         </div>
