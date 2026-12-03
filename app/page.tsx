@@ -7,16 +7,16 @@ import Testimonials from '@/components/Testimonials';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Integration & ERP Consulting - Northline Operations',
+  title: 'Dynamics 365 & ERP Assurance, Integration Consulting - Northline Operations',
   description:
-    'Cut integration platform costs and de-risk your Dynamics 365 or ERP rollout. Independent consulting for operations-heavy companies in Ontario.',
+    'Independent Dynamics 365 and ERP go-live assurance, plus integration cost reduction. Consulting for operations-heavy companies in Ontario.',
   alternates: { canonical: '/' },
 };
 
 const faqs = [
   {
     q: 'What does it cost?',
-    a: 'An Integration Health Snapshot starts at $2,500 CAD and an ERP Readiness Review at $7,500 CAD, both fixed-scope with a price and dates agreed up front. Prices are plus applicable taxes. Ongoing support is quoted separately.',
+    a: 'An ERP Readiness Review starts at $7,500 CAD, an Integration Health Snapshot at $2,500 CAD and QA practice setup at $8,000 CAD for the first phase, all fixed-scope with a price and dates agreed up front. Prices are plus applicable taxes. Ongoing support is quoted separately.',
   },
   {
     q: 'Do you replace our implementation partner?',
@@ -48,18 +48,18 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="wrap">
-          <h1>Cut integration costs. De-risk your ERP rollout.</h1>
+          <h1>De-risk your ERP rollout. Cut integration costs.</h1>
           <p className="lead">
-            Northline Operations helps operations-heavy companies bring down the cost of unreliable integrations and get
-            independent, senior assurance on Dynamics 365 and other ERP projects.
+            Northline Operations gives operations-heavy companies independent, senior assurance on Dynamics 365 and
+            other ERP projects, and brings down the cost of unreliable integrations.
           </p>
           <div className="actions">
             <a className="btn" href={site.bookingUrl}>
               Book a 30-minute call
             </a>
-            <Link className="btn secondary" href="/integration-optimization">
+            <a className="btn secondary" href="#services">
               See our services
-            </Link>
+            </a>
           </div>
           <p className="hero-link">
             <Link href="/readiness-checklists">Free: Dynamics 365 readiness checklists &rarr;</Link>
@@ -69,38 +69,43 @@ export default function Home() {
 
       <section className="proofband">
         <div className="wrap">
-          <strong>600M &rarr; 250M tasks a year.</strong> Integration platform usage cut by more than half, with uptime
-          above 99% and an estimated $200K or more a year in avoided licensing cost.
+          <strong>3 Dynamics 365 / AX implementations delivered or assured.</strong> Also cut integration platform usage from
+          600M to 250M tasks a year, with uptime above 99% and an estimated $200K or more a year in avoided licensing
+          cost.
         </div>
       </section>
 
-      <section className="block">
+      <section className="block" id="services">
         <div className="wrap">
-          <h2>Two ways we help</h2>
-          <div className="grid-2">
-            <div className="card">
-              <h3>Integration Assessment &amp; Optimization</h3>
-              <p>
-                Integration platform bills grow quietly, and nobody can say which flows still matter. We audit your
-                integration landscape, retire what is redundant, redesign the rest around common patterns, and set
-                standards so new builds stay clean. Typical outcome: lower platform cost and fewer failures.
-              </p>
-              <Link href="/integration-optimization">Learn more</Link>
-            </div>
+          <h2>How we help</h2>
+          <div className="grid-3">
             <div className="card">
               <h3>D365 &amp; ERP Implementation Assurance</h3>
               <p>
                 Large ERP projects need someone who is not the vendor and not the project team to say whether they are
-                ready. We set the test strategy, shape UAT, scope test automation, and give leadership a clear go or
+                ready. I set the test strategy, shape UAT, scope test automation, and give leadership a clear go or
                 no-go at each milestone.
               </p>
               <Link href="/erp-assurance">Learn more</Link>
             </div>
+            <div className="card">
+              <h3>Integration Assessment &amp; Optimization</h3>
+              <p>
+                Integration platform bills grow quietly, and nobody can say which flows still matter. I audit your
+                integration landscape, retire what is redundant, redesign the rest around common patterns, and set
+                standards so new builds stay clean.
+              </p>
+              <Link href="/integration-optimization">Learn more</Link>
+            </div>
+            <div className="card">
+              <h3>QA Practice Setup &amp; Vendor Selection</h3>
+              <p>
+                Starting or fixing a QA function? I build the test strategy, standards, team structure and release gates,
+                and help you choose an automation vendor, for ERP projects and any team that ships software.
+              </p>
+              <Link href="/qa-practice">Learn more</Link>
+            </div>
           </div>
-          <p className="meta" style={{ marginTop: 16 }}>
-            Also: <Link href="/qa-practice">QA practice setup and automation vendor selection</Link> for teams building
-            testing from scratch.
-          </p>
         </div>
       </section>
 

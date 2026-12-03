@@ -13,8 +13,9 @@ export const site = {
 };
 
 export const nav = [
-  { href: '/integration-optimization', label: 'Integration Optimization' },
   { href: '/erp-assurance', label: 'D365 & ERP Assurance' },
+  { href: '/integration-optimization', label: 'Integration Optimization' },
+  { href: '/qa-practice', label: 'QA Practice Setup' },
   { href: '/about', label: 'About' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
