@@ -13,7 +13,7 @@ export const testimonials: Testimonial[] = [
       'Garry brings vast experience from multiple ERP implementations, and it showed throughout our Dynamics 365 project. What stood out most was the accuracy of his foresight. The risks and challenges he flagged early on consistently played out just as he predicted. He was instrumental in helping us define and guide a proper end-to-end business process testing framework, while also providing valuable direction and recommendations on our test automation strategy. Beyond that, his deep risk assessments and detailed analysis of performance testing results and severities gave our leadership the clarity needed to make confident decisions. Collaborating seamlessly across our implementation partner, IT, and the business, Garry would be a tremendous asset to any organization.',
     name: 'Shiran Daniel',
     title: 'Quality Assurance Lead',
-    company: 'Canadian Crown corporation',
+    company: 'Provincial Crown corporation',
     page: ['home', 'erp'],
   },
   {
@@ -21,7 +21,7 @@ export const testimonials: Testimonial[] = [
       "As Director of Solution Delivery, I valued having an independent view of how ready our Dynamics 365 project really was. Garry's recommendations at each milestone were clear and well supported, and his analysis of the performance testing results helped us understand the risks and make confident decisions. His guidance to our QA lead and the wider team strengthened the project.",
     name: 'Stephen Standing',
     title: 'Director, Solution Delivery',
-    company: 'Canadian Crown corporation',
+    company: 'Provincial Crown corporation',
     page: ['home', 'erp'],
   },
   {
@@ -29,7 +29,7 @@ export const testimonials: Testimonial[] = [
       'Garry brought clear, independent testing leadership to our Dynamics 365 project. His recommendations at each milestone helped our leadership make confident go or no-go decisions, and he worked well across our implementation partner, IT, and the business.',
     name: 'Keji Allo',
     title: 'IT Lead',
-    company: 'Canadian Crown corporation',
+    company: 'Provincial Crown corporation',
     page: ['home', 'erp'],
   },
 ];
