@@ -1,9 +1,10 @@
 import { testimonials } from '@/content/testimonials';
 
-type Where = 'home' | 'integration' | 'erp';
+type Where = 'home' | 'integration' | 'erp' | 'qa';
 
 export default function Testimonials({ where }: { where: Where }) {
-  const items = testimonials.filter((t) => !t.page || [t.page].flat().includes(where));
+  // The home page shows every testimonial; other pages show only those tagged for them.
+  const items = where === 'home' ? testimonials : testimonials.filter((t) => !t.page || [t.page].flat().includes(where));
   if (items.length === 0) return null;
   return (
     <section className="block">

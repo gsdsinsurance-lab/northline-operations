@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import CtaBand from '@/components/CtaBand';
+import Testimonials from '@/components/Testimonials';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -139,6 +140,7 @@ export default function QaPractice() {
         </div>
       </section>
 
+      <Testimonials where="qa" />
       <CtaBand title="Need a QA practice that lasts?" />
     </>
   );

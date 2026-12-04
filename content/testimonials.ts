@@ -3,7 +3,7 @@ export type Testimonial = {
   name: string;
   title: string;
   company: string; // use an anonymous descriptor if the client has not approved naming
-  page?: ('home' | 'integration' | 'erp') | ('home' | 'integration' | 'erp')[];
+  page?: ('integration' | 'erp' | 'qa') | ('integration' | 'erp' | 'qa')[]; // the home page always shows all
 };
 
 // Add real, approved quotes here. The section stays hidden while this list is empty.
@@ -14,7 +14,7 @@ export const testimonials: Testimonial[] = [
     name: 'Shiran Daniel',
     title: 'Quality Assurance Lead',
     company: 'ANBL (Provincial Crown Corporation)',
-    page: ['home', 'erp'],
+    page: 'erp',
   },
   {
     quote:
@@ -22,7 +22,7 @@ export const testimonials: Testimonial[] = [
     name: 'Stephen Standing',
     title: 'Director, Solution Delivery',
     company: 'ANBL (Provincial Crown Corporation)',
-    page: ['home', 'erp'],
+    page: 'erp',
   },
   {
     quote:
@@ -30,6 +30,6 @@ export const testimonials: Testimonial[] = [
     name: 'Keji Allo',
     title: 'IT Lead',
     company: 'ANBL (Provincial Crown Corporation)',
-    page: ['home', 'erp'],
+    page: 'erp',
   },
 ];
