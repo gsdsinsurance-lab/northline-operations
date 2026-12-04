@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '@vercel/analytics';
 import type { Checklist } from '@/lib/checklists';
 
 function toMd(lists: Checklist[]) {
@@ -39,6 +40,7 @@ export default function ChecklistGate() {
       if (got.length === 0) throw new Error('Something went wrong. Please try again, or email info@northlineoperations.com.');
       setLists(got);
       setStatus('ok');
+      track('checklist_requested');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong.');
       setStatus('err');

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '@vercel/analytics';
 
 export default function ContactForm() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'ok' | 'err'>('idle');
@@ -22,6 +23,7 @@ export default function ContactForm() {
       if (!res.ok) throw new Error(json.error || 'Something went wrong. Please email me directly.');
       form.reset();
       setStatus('ok');
+      track('contact_submitted');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong.');
       setStatus('err');
