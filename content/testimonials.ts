@@ -32,4 +32,12 @@ export const testimonials: Testimonial[] = [
     company: 'ANBL (Provincial Crown Corporation)',
     page: 'erp',
   },
+  {
+    quote:
+      'Garry built our QA practice at Goodfood from the ground up. He hired and onboarded a team of five, selected and engaged a vendor for test automation, and put in place the strategy and processes to test our mobile app, website and D365 for operations with confidence. He did it in a way that fit how our business actually worked rather than imposing heavy processes. He is thorough, practical, and communicates risk clearly to both technical teams and business leaders. I would gladly work with him again and recommend him to any organization that needs to build a QA practice.',
+    name: 'Laurie McBride',
+    title: 'Senior Director, PMO',
+    company: 'GoodFood Market',
+    page: 'qa',
+  },
 ];
