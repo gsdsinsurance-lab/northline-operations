@@ -40,4 +40,12 @@ export const testimonials: Testimonial[] = [
     company: 'GoodFood Market',
     page: 'qa',
   },
+  {
+    quote:
+      "I've worked with Garry on multiple projects over the years, and I hired him at StarTech, where he was the sole test lead on our D365 and Kentico CMS implementations. He built a Robot Framework automation solution that let us test four Microsoft releases a year without pulling in key users, and he led an offshore team to build it end to end. He's dependable and thorough, and I'd gladly work with him again.",
+    name: 'Pat J',
+    title: 'Program Manager',
+    company: 'Crestwood Consulting Partners',
+    page: 'qa',
+  },
 ];
